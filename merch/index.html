@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Lola Gloss: new album Sugar Static, spring tour dates and merch.">
+  <title>Merch | Lola Gloss</title>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="merch">
+  <nav aria-label="Main">
+    <a href="../index.html">Home</a>
+    <a href="../album/index.html">New album</a>
+    <a href="../tour/index.html">Tour</a>
+    <a href="../merch/index.html" aria-current="page">Merch</a>
+    <a href="../about/index.html">About</a>
+    <a href="../merch/index.html#bag-box">Bag (<span id="bag-count">0</span>)</a>
+  </nav>
+
+  <main>
+    <header class="banner photo"><h1>Store</h1></header>
+    <section id="merch">
+      <div class="merch">
+        <article class="box"><h3>Baby tee</h3><p>£22</p><button data-name="Baby tee" data-price="22">Add to bag</button></article>
+        <article class="box"><h3>Glitter cap</h3><p>£18</p><button data-name="Glitter cap" data-price="18">Add to bag</button></article>
+        <article class="box"><h3>Signed CD</h3><p>£12</p><button data-name="Signed CD" data-price="12">Add to bag</button></article>
+      </div>
+      <div class="box" id="bag-box">
+        <h2>Your bag</h2>
+        <ul id="bag-list"></ul>
+        <p id="bag-total" aria-live="polite">Your bag is empty. Add something from the merch above.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>Lola Gloss is a fictional artist. Nothing is really for sale.</footer>
+  <script src="../script.js"></script>
+</body>
+</html>
