@@ -1,0 +1,22 @@
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+section,header{max-width:860px;margin:auto;padding:3.5rem 1.2rem}
+nav{display:flex;gap:1.2rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+nav a{color:inherit}
+h2{margin-bottom:1rem;font-size:2rem}
+li{display:flex;justify-content:space-between;gap:1rem;padding:.9rem 0;border-bottom:1px solid}
+ul{list-style:none;padding:0}
+button,input,select{font:inherit;padding:.7rem 1.1rem;margin:.3rem 0}
+button{cursor:pointer}
+footer{text-align:center;padding:2rem}
+
+body{background:#aee4ff radial-gradient(#fff 2px,transparent 3px) 0 0/34px 34px;color:#3b1460;font-family:Nunito,sans-serif;text-align:center}
+h1,h2{font-family:'Bagel Fat One',cursive;font-weight:400}
+h1{font-size:clamp(3.5rem,15vw,8rem);color:#ff3fa4;text-shadow:0 5px 0 #fff,0 10px 0 #3b1460;line-height:1;margin-bottom:1.5rem}
+.box{background:#fff;border:3px solid;border-radius:28px;padding:1.5rem;box-shadow:6px 6px 0 #ff3fa4}
+#count{font:2.2rem 'Bagel Fat One',cursive}
+.merch{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+.merch span{font-size:4rem;display:block}
+button{background:#d8ff4f;border:3px solid #3b1460;border-radius:99px;font-weight:800}
+.s{display:inline-block;font-size:2.5rem;cursor:pointer;transition:transform .2s}
+.s:hover{transform:rotate(20deg) scale(1.3)}
