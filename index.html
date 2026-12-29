@@ -1,14 +1,42 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lola Gloss</title><link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Nunito:wght@500;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"></head><body>
-<nav><a href="#album">New album</a><a href="#tour">Tour</a><a href="#merch">Merch</a></nav>
-<header><h1>Lola Gloss</h1><p><span class="s">⭐</span> <span class="s">💿</span> <span class="s">🦋</span> <span class="s">🍒</span></p></header>
-<section id="album" class="box"><h2>Sugar Static is coming</h2><p id="count" aria-live="off"></p></section>
-<section id="tour"><h2>Tour</h2><ul><li><b>3 Apr</b>Manchester</li><li><b>5 Apr</b>Birmingham</li><li><b>9 Apr</b>London</li></ul></section>
-<section id="merch"><h2>Merch</h2><div class="merch">
-<div class="box"><span>👕</span>Baby tee, £22<br><button data-p="22">Add to bag</button></div>
-<div class="box"><span>🧢</span>Glitter cap, £18<br><button data-p="18">Add to bag</button></div>
-<div class="box"><span>💿</span>Signed CD, £12<br><button data-p="12">Add to bag</button></div></div>
-<h2 id="bag" aria-live="polite">Your bag is empty</h2></section>
-<footer>Lola Gloss is a fictional artist. Nothing is really for sale.</footer>
-<script src="script.js"></script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Lola Gloss: new album Sugar Static, spring tour dates and merch.">
+  <title>Lola Gloss</title>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+  <nav aria-label="Main">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="album/index.html">New album</a>
+    <a href="tour/index.html">Tour</a>
+    <a href="merch/index.html">Merch</a>
+    <a href="about/index.html">About</a>
+    <a href="merch/index.html#bag-box">Bag (<span id="bag-count">0</span>)</a>
+  </nav>
+
+  <main>
+    <header class="hero photo p1">
+      <p>The new album</p>
+      <h1>Lola Gloss</h1>
+      <p>Sugar Static · 12 March 2027</p>
+      <a class="btn" href="album/index.html">Explore the album</a>
+    </header>
+    <section id="album">
+      <h2>Out in</h2>
+      <p id="count" role="timer"></p>
+    </section>
+    <div class="tiles">
+      <a class="photo p2" href="tour/index.html">Tour</a>
+      <a class="photo p3" href="merch/index.html">Store</a>
+      <a class="photo p4" href="about/index.html">About</a>
+    </div>
+  </main>
+
+  <footer>Lola Gloss is a fictional artist. Nothing is really for sale.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
